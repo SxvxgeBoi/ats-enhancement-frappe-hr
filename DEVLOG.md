@@ -16,12 +16,26 @@
 - Inspected Link and Table fields to understand relationships.
 - Documented findings in `notes/ATS-ARCHITECTURE.md`.
 
+### Day 3: Job Applicant AI Enrichment Fields
+- Added AI Score, AI Summary, Source Channel, and Skills Extracted fields.
+- Created the ATS Extracted Skill child DocType.
+- Exported Job Applicant custom fields as fixtures.
+- Verified the fields on the Job Applicant form.
+- Committed and pushed the implementation to GitHub.
+
+### Day 4: ATS Dashboard Config
+- Created the ATS Dashboard Config DocType.
+- Configured automatic naming using Configuration Name.
+- Added hiring stages and scoring weight fields.
+- Added auto-rejection threshold and enable/disable setting.
+- Created two test configurations: Standard Hiring and Skills Focused.
+- Generated and staged the DocType app files.
+
 ### Repository Setup
 - Connected the project repository to GitHub.
 - Established `main` as the primary branch.
 - Consolidated architecture documentation into the app repository.
+- Configured persistent GitHub CLI authentication in WSL.
 
 ### Upcoming Work
-- Day 3: Add custom fields to Job Applicant.
-- Day 4: Create ATS Dashboard Config DocType.
-- Day 5: Review, test, document, and push Week 1 deliverables.
+- Day 5: Week 1 review, testing, documentation, and final GitHub push.
