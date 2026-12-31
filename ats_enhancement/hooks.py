@@ -286,3 +286,10 @@ fixtures = [
         ]
     }
 ]
+
+
+doc_events = {
+    "Job Applicant": {
+        "on_update": "ats_enhancement.resume_parser.queue_resume_parsing"
+    }
+}
